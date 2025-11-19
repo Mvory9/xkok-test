@@ -1,0 +1,11 @@
+# Окружение
+.env
+
+# IDE
+/.idea
+
+# Билд
+/dist
+
+# Файлы NodeJS
+/node_modules
