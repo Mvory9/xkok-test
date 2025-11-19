@@ -1,15 +1,22 @@
 {
-  "name": "kok-test",
-  "version": "1.0.0",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
-  "devDependencies": {
-    "@types/node": "^24.10.1"
-  }
+	"name": "kok-test",
+	"version": "1.0.0",
+	"main": "index.js",
+	"scripts": {
+		"build": "tsc",
+		"run": "node ./dist/index.js",
+		"start": "tsc && node ./dist/index.js",
+		"dev": "nodemon --exec npx tsx ./src/index.ts"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"description": "",
+	"devDependencies": {
+		"@types/node": "^24.10.1"
+	},
+	"dependencies": {
+		"dotenv": "^17.2.3",
+		"telegraf": "^4.16.3"
+	}
 }
